@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.etinger-cazan.de/sitemap.xml
+
+# Allow all major search engine bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Block private/system files
+Disallow: /cgi-bin/
+Disallow: /*.php$
+Disallow: /wp-admin/
+Disallow: /tmp/
